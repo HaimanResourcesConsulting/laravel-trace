@@ -1,0 +1,49 @@
+{
+    "name": "hrc/laravel-trace",
+    "description": "Request IDs and structured, privacy-safe logs for Laravel, so any problem can be traced from the customer's screen to the log line.",
+    "keywords": ["laravel", "logging", "tracing", "request-id", "observability"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Haiman Resources Consulting",
+            "homepage": "https://github.com/HaimanResourcesConsulting"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/log": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HRC\\Trace\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HRC\\Trace\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HRC\\Trace\\TraceServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
