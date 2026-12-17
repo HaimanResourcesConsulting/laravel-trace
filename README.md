@@ -29,7 +29,7 @@ It never logs request or response bodies, and redacts values for keys containing
 composer require hrc/laravel-trace
 ```
 
-That's all: the service provider is discovered automatically and the middleware is added to the front of the global stack. Requires PHP 8.2+ and Laravel 11 or 12.
+That's all: the service provider is discovered automatically and the middleware is added to the front of the global stack. Requires PHP 8.2+ and Laravel 12, or PHP 8.3+ and Laravel 13.
 
 To change the defaults, publish the config:
 
